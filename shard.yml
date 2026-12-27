@@ -1,0 +1,10 @@
+name: ara4793
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Dramatic Reading Guide — Interactive dramatic reading guide with educational guidance, myths and truths and FAQs (ARA 4793, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4793:
+    main: src/main.cr
